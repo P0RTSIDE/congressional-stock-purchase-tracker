@@ -211,8 +211,7 @@ def build_member_summaries(
             f"the vote ({purchases} purchase{'s' if purchases != 1 else ''}, "
             f"{sales} sale{'s' if sales != 1 else ''}"
             f"{f', {large_trades} at $50k+' if large_trades else ''}). "
-            f"These are timing overlaps only. They do not prove the member traded because "
-            f"of this bill or that the vote moved any stock price."
+            f"These are timing overlaps between the trade dates and the roll call."
         )
 
         summaries.append(

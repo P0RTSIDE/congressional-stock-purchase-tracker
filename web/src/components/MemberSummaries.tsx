@@ -110,8 +110,8 @@ export function MemberSummaries({ summaries, billTitle, billSummary }: MemberSum
                         {trade.exposure_plain ?? trade.exposure_rationale}
                       </p>
                       <p className="member-trade-impact">
-                        This shows a possible connection, not proof the trade was
-                        tied to the vote or that the vote changed the stock price.
+                        This shows a possible timing connection between the trade
+                        and the vote.
                       </p>
                     </div>
                   ))}

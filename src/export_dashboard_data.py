@@ -175,14 +175,14 @@ def export_dashboard_data() -> Path:
         "framing": sanitize_text(
             summary.get(
                 "framing",
-                "Temporal associations only, not evidence of wrongdoing or influence.",
+                "Temporal associations between trades and votes.",
             )
         ),
         "exposure_framing": sanitize_text(
             "Does this vote affect the stock? Link strength varies by bill and ticker. "
             "AI bills may map to platforms (META, GOOG), chips/cloud (NVDA, MSFT), or "
             "data-center energy (NEE, EQIX). Space/defense bills map to aerospace primes. "
-            "None of this proves price impact or insider trading."
+            "Link strength is an editorial map of possible exposure."
         ),
         "summary": summary.get("summary", {}),
         "bills": bills,

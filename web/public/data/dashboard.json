@@ -13,8 +13,8 @@
     "social_media",
     "society"
   ],
-  "framing": "Temporal associations between PTR trades and legislative votes. Not evidence of insider trading, influence, or wrongdoing.",
-  "exposure_framing": "Does this vote affect the stock? Link strength varies by bill and ticker. AI bills may map to platforms (META, GOOG), chips/cloud (NVDA, MSFT), or data-center energy (NEE, EQIX). Space/defense bills map to aerospace primes. None of this proves price impact or insider trading.",
+  "framing": "Temporal associations between PTR trades and legislative votes.",
+  "exposure_framing": "Does this vote affect the stock? Link strength varies by bill and ticker. AI bills may map to platforms (META, GOOG), chips/cloud (NVDA, MSFT), or data-center energy (NEE, EQIX). Space/defense bills map to aerospace primes. Link strength is an editorial map of possible exposure.",
   "summary": {
     "total_signals": 1461,
     "unique_members": 27,
@@ -437,7 +437,7 @@
         "sales": 13,
         "large_trades": 2,
         "min_days_before_vote": 35,
-        "overview": "Lisa C. McClain (R) disclosed 44 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 35 days before the vote (31 purchases, 13 sales, 2 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Lisa C. McClain (R) disclosed 44 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 35 days before the vote (31 purchases, 13 sales, 2 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "NOC",
@@ -982,7 +982,7 @@
         "sales": 8,
         "large_trades": 0,
         "min_days_before_vote": 42,
-        "overview": "Val T. Hoyle (D) disclosed 40 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 42 days before the vote (32 purchases, 8 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Val T. Hoyle (D) disclosed 40 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 42 days before the vote (32 purchases, 8 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "LMT",
@@ -1479,7 +1479,7 @@
         "sales": 1,
         "large_trades": 24,
         "min_days_before_vote": 5,
-        "overview": "Cleo Fields (D) disclosed 37 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 5 days before the vote (36 purchases, 1 sale, 24 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Cleo Fields (D) disclosed 37 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 5 days before the vote (36 purchases, 1 sale, 24 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -1940,7 +1940,7 @@
         "sales": 8,
         "large_trades": 0,
         "min_days_before_vote": 45,
-        "overview": "Julia Letlow (R) disclosed 21 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 45 days before the vote (13 purchases, 8 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julia Letlow (R) disclosed 21 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 45 days before the vote (13 purchases, 8 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "BA",
@@ -2209,7 +2209,7 @@
         "sales": 11,
         "large_trades": 5,
         "min_days_before_vote": 119,
-        "overview": "Jefferson Shreve (R) disclosed 14 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 119 days before the vote (3 purchases, 11 sales, 5 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jefferson Shreve (R) disclosed 14 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 119 days before the vote (3 purchases, 11 sales, 5 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "LMT",
@@ -2394,7 +2394,7 @@
         "sales": 6,
         "large_trades": 0,
         "min_days_before_vote": 3,
-        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 12 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 3 days before the vote (6 purchases, 6 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 12 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 3 days before the vote (6 purchases, 6 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "LMT",
@@ -2555,7 +2555,7 @@
         "sales": 10,
         "large_trades": 0,
         "min_days_before_vote": 25,
-        "overview": "Julie Johnson (D) disclosed 12 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 25 days before the vote (2 purchases, 10 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julie Johnson (D) disclosed 12 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 25 days before the vote (2 purchases, 10 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "RTX",
@@ -2716,7 +2716,7 @@
         "sales": 5,
         "large_trades": 0,
         "min_days_before_vote": 77,
-        "overview": "Robert P. Bresnahan, Jr. (R) disclosed 12 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 77 days before the vote (7 purchases, 5 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Robert P. Bresnahan, Jr. (R) disclosed 12 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 77 days before the vote (7 purchases, 5 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "NOC",
@@ -2877,7 +2877,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 138,
-        "overview": "Jonathan L. Jackson (D) disclosed 9 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 138 days before the vote (8 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jonathan L. Jackson (D) disclosed 9 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 138 days before the vote (8 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -3002,7 +3002,7 @@
         "sales": 2,
         "large_trades": 0,
         "min_days_before_vote": 75,
-        "overview": "Josh Gottheimer (D) disclosed 5 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 75 days before the vote (3 purchases, 2 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Josh Gottheimer (D) disclosed 5 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 75 days before the vote (3 purchases, 2 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "NVDA",
@@ -3079,7 +3079,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 11,
-        "overview": "Marjorie Taylor Greene (R) disclosed 4 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 11 days before the vote (4 purchases, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Marjorie Taylor Greene (R) disclosed 4 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 11 days before the vote (4 purchases, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "PLTR",
@@ -3144,7 +3144,7 @@
         "sales": 2,
         "large_trades": 0,
         "min_days_before_vote": 5,
-        "overview": "David J. Taylor (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 5 days before the vote (1 purchase, 2 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "David J. Taylor (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 5 days before the vote (1 purchase, 2 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "AVGO",
@@ -3197,7 +3197,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 28,
-        "overview": "Tim Moore (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 28 days before the vote (3 purchases, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Tim Moore (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 28 days before the vote (3 purchases, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "INTC",
@@ -3250,7 +3250,7 @@
         "sales": 3,
         "large_trades": 0,
         "min_days_before_vote": 108,
-        "overview": "Austin Scott (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 108 days before the vote (0 purchases, 3 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Austin Scott (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 108 days before the vote (0 purchases, 3 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "GE",
@@ -3303,7 +3303,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 21,
-        "overview": "Dan Newhouse (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 21 days before the vote (1 purchase, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Dan Newhouse (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 21 days before the vote (1 purchase, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "RTX",
@@ -3344,7 +3344,7 @@
         "sales": 2,
         "large_trades": 1,
         "min_days_before_vote": 209,
-        "overview": "Daniel Meuser (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 209 days before the vote (0 purchases, 2 sales, 1 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Daniel Meuser (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 209 days before the vote (0 purchases, 2 sales, 1 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "NVDA",
@@ -3385,7 +3385,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 31,
-        "overview": "Adam Smith (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 31 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Adam Smith (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 31 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "GOOG",
@@ -3414,7 +3414,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 67,
-        "overview": "James Comer (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 67 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "James Comer (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 67 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "AVGO",
@@ -3443,7 +3443,7 @@
         "sales": 1,
         "large_trades": 1,
         "min_days_before_vote": 97,
-        "overview": "John W. Rose (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 97 days before the vote (0 purchases, 1 sale, 1 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "John W. Rose (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 97 days before the vote (0 purchases, 1 sale, 1 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "GOOG",
@@ -3472,7 +3472,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 123,
-        "overview": "Thomas H. Kean, Jr. (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 123 days before the vote (1 purchase, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Thomas H. Kean, Jr. (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 123 days before the vote (1 purchase, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "AMZN",
@@ -3501,7 +3501,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 174,
-        "overview": "Sheri Biggs (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 174 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Sheri Biggs (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on SPACE Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 174 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "CVX",
@@ -3532,7 +3532,7 @@
         "sales": 10,
         "large_trades": 0,
         "min_days_before_vote": 31,
-        "overview": "Lisa C. McClain (R) disclosed 22 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 31 days before the vote (12 purchases, 10 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Lisa C. McClain (R) disclosed 22 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 31 days before the vote (12 purchases, 10 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -3813,7 +3813,7 @@
         "sales": 7,
         "large_trades": 0,
         "min_days_before_vote": 69,
-        "overview": "Val T. Hoyle (D) disclosed 13 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 69 days before the vote (6 purchases, 7 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Val T. Hoyle (D) disclosed 13 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 69 days before the vote (6 purchases, 7 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -3986,7 +3986,7 @@
         "sales": 1,
         "large_trades": 1,
         "min_days_before_vote": 13,
-        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 10 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 13 days before the vote (9 purchases, 1 sale, 1 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 10 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 13 days before the vote (9 purchases, 1 sale, 1 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4123,7 +4123,7 @@
         "sales": 4,
         "large_trades": 0,
         "min_days_before_vote": 130,
-        "overview": "Julia Letlow (R) disclosed 8 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 130 days before the vote (4 purchases, 4 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julia Letlow (R) disclosed 8 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 130 days before the vote (4 purchases, 4 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4236,7 +4236,7 @@
         "sales": 0,
         "large_trades": 4,
         "min_days_before_vote": 74,
-        "overview": "Cleo Fields (D) disclosed 7 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 74 days before the vote (7 purchases, 0 sales, 4 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Cleo Fields (D) disclosed 7 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 74 days before the vote (7 purchases, 0 sales, 4 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4337,7 +4337,7 @@
         "sales": 6,
         "large_trades": 0,
         "min_days_before_vote": 18,
-        "overview": "Julie Johnson (D) disclosed 6 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 18 days before the vote (0 purchases, 6 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julie Johnson (D) disclosed 6 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 18 days before the vote (0 purchases, 6 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4426,7 +4426,7 @@
         "sales": 2,
         "large_trades": 1,
         "min_days_before_vote": 203,
-        "overview": "Jefferson Shreve (R) disclosed 5 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 203 days before the vote (3 purchases, 2 sales, 1 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jefferson Shreve (R) disclosed 5 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 203 days before the vote (3 purchases, 2 sales, 1 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4503,7 +4503,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 38,
-        "overview": "Marjorie Taylor Greene (R) disclosed 4 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 38 days before the vote (4 purchases, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Marjorie Taylor Greene (R) disclosed 4 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 38 days before the vote (4 purchases, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4568,7 +4568,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 115,
-        "overview": "Tim Moore (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 115 days before the vote (3 purchases, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Tim Moore (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 115 days before the vote (3 purchases, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "UNH",
@@ -4621,7 +4621,7 @@
         "sales": 3,
         "large_trades": 0,
         "min_days_before_vote": 201,
-        "overview": "David J. Taylor (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 201 days before the vote (0 purchases, 3 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "David J. Taylor (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 201 days before the vote (0 purchases, 3 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4674,7 +4674,7 @@
         "sales": 2,
         "large_trades": 0,
         "min_days_before_vote": 34,
-        "overview": "Kevin Hern (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 34 days before the vote (0 purchases, 2 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Kevin Hern (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 34 days before the vote (0 purchases, 2 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4715,7 +4715,7 @@
         "sales": 2,
         "large_trades": 0,
         "min_days_before_vote": 77,
-        "overview": "Thomas H. Kean, Jr. (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 77 days before the vote (0 purchases, 2 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Thomas H. Kean, Jr. (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 77 days before the vote (0 purchases, 2 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4756,7 +4756,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 193,
-        "overview": "Josh Gottheimer (D) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 193 days before the vote (2 purchases, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Josh Gottheimer (D) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 193 days before the vote (2 purchases, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4797,7 +4797,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 10,
-        "overview": "Dwight Evans (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 10 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Dwight Evans (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 10 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4826,7 +4826,7 @@
         "sales": 1,
         "large_trades": 1,
         "min_days_before_vote": 181,
-        "overview": "John W. Rose (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 181 days before the vote (0 purchases, 1 sale, 1 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "John W. Rose (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 181 days before the vote (0 purchases, 1 sale, 1 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4855,7 +4855,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 200,
-        "overview": "Jared Moskowitz (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 200 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jared Moskowitz (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 200 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "UNH",
@@ -4884,7 +4884,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 206,
-        "overview": "Robert P. Bresnahan, Jr. (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 206 days before the vote (1 purchase, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Robert P. Bresnahan, Jr. (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 206 days before the vote (1 purchase, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4913,7 +4913,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 273,
-        "overview": "Jonathan L. Jackson (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 273 days before the vote (1 purchase, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jonathan L. Jackson (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 273 days before the vote (1 purchase, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "PANW",
@@ -4942,7 +4942,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 293,
-        "overview": "Daniel Meuser (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 293 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Daniel Meuser (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Social Security Child Protection Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 293 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -4973,7 +4973,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 34,
-        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 34 days before the vote (1 purchase, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 34 days before the vote (1 purchase, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "LMT",
@@ -5014,7 +5014,7 @@
         "sales": 2,
         "large_trades": 0,
         "min_days_before_vote": 119,
-        "overview": "Jefferson Shreve (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 119 days before the vote (0 purchases, 2 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jefferson Shreve (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 119 days before the vote (0 purchases, 2 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "LMT",
@@ -5055,7 +5055,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 21,
-        "overview": "Dan Newhouse (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 21 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Dan Newhouse (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 21 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "RTX",
@@ -5084,7 +5084,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 25,
-        "overview": "Julie Johnson (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 25 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julie Johnson (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 25 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "RTX",
@@ -5113,7 +5113,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 314,
-        "overview": "Val T. Hoyle (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 314 days before the vote (1 purchase, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Val T. Hoyle (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 314 days before the vote (1 purchase, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "LMT",
@@ -5142,7 +5142,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 320,
-        "overview": "Julia Letlow (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 320 days before the vote (1 purchase, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julia Letlow (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Personnel Oversight and Shift Tracking Act of 2025 (POST Act). Recorded roll-call position on this vote: Yea. Closest trade activity was 320 days before the vote (1 purchase, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "BAH",
@@ -5173,7 +5173,7 @@
         "sales": 0,
         "large_trades": 32,
         "min_days_before_vote": 21,
-        "overview": "Cleo Fields (D) disclosed 48 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 21 days before the vote (48 purchases, 0 sales, 32 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Cleo Fields (D) disclosed 48 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 21 days before the vote (48 purchases, 0 sales, 32 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -5766,7 +5766,7 @@
         "sales": 19,
         "large_trades": 0,
         "min_days_before_vote": 116,
-        "overview": "Lisa C. McClain (R) disclosed 40 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 116 days before the vote (21 purchases, 19 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Lisa C. McClain (R) disclosed 40 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 116 days before the vote (21 purchases, 19 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -6263,7 +6263,7 @@
         "sales": 9,
         "large_trades": 1,
         "min_days_before_vote": 0,
-        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 27 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 0 days before the vote (18 purchases, 9 sales, 1 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 27 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 0 days before the vote (18 purchases, 9 sales, 1 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -6604,7 +6604,7 @@
         "sales": 8,
         "large_trades": 1,
         "min_days_before_vote": 154,
-        "overview": "Val T. Hoyle (D) disclosed 16 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 154 days before the vote (8 purchases, 8 sales, 1 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Val T. Hoyle (D) disclosed 16 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 154 days before the vote (8 purchases, 8 sales, 1 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -6813,7 +6813,7 @@
         "sales": 5,
         "large_trades": 0,
         "min_days_before_vote": 15,
-        "overview": "David J. Taylor (R) disclosed 15 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 15 days before the vote (10 purchases, 5 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "David J. Taylor (R) disclosed 15 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 15 days before the vote (10 purchases, 5 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -7010,7 +7010,7 @@
         "sales": 7,
         "large_trades": 0,
         "min_days_before_vote": 68,
-        "overview": "Julie Johnson (D) disclosed 10 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 68 days before the vote (3 purchases, 7 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julie Johnson (D) disclosed 10 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 68 days before the vote (3 purchases, 7 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -7147,7 +7147,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 258,
-        "overview": "Robert P. Bresnahan, Jr. (R) disclosed 8 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 258 days before the vote (7 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Robert P. Bresnahan, Jr. (R) disclosed 8 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 258 days before the vote (7 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -7260,7 +7260,7 @@
         "sales": 3,
         "large_trades": 0,
         "min_days_before_vote": 12,
-        "overview": "Julia Letlow (R) disclosed 7 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 12 days before the vote (4 purchases, 3 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julia Letlow (R) disclosed 7 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 12 days before the vote (4 purchases, 3 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -7361,7 +7361,7 @@
         "sales": 3,
         "large_trades": 0,
         "min_days_before_vote": 22,
-        "overview": "Josh Gottheimer (D) disclosed 7 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 22 days before the vote (4 purchases, 3 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Josh Gottheimer (D) disclosed 7 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 22 days before the vote (4 purchases, 3 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -7462,7 +7462,7 @@
         "sales": 1,
         "large_trades": 3,
         "min_days_before_vote": 288,
-        "overview": "Jefferson Shreve (R) disclosed 5 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 288 days before the vote (4 purchases, 1 sale, 3 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jefferson Shreve (R) disclosed 5 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 288 days before the vote (4 purchases, 1 sale, 3 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -7539,7 +7539,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 105,
-        "overview": "Jonathan L. Jackson (D) disclosed 4 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 105 days before the vote (3 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jonathan L. Jackson (D) disclosed 4 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 105 days before the vote (3 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -7604,7 +7604,7 @@
         "sales": 3,
         "large_trades": 0,
         "min_days_before_vote": 32,
-        "overview": "Thomas H. Kean, Jr. (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 32 days before the vote (0 purchases, 3 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Thomas H. Kean, Jr. (R) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 32 days before the vote (0 purchases, 3 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -7657,7 +7657,7 @@
         "sales": 2,
         "large_trades": 3,
         "min_days_before_vote": 39,
-        "overview": "Nancy Pelosi (D) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 39 days before the vote (1 purchase, 2 sales, 3 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Nancy Pelosi (D) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 39 days before the vote (1 purchase, 2 sales, 3 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "NVDA",
@@ -7710,7 +7710,7 @@
         "sales": 2,
         "large_trades": 0,
         "min_days_before_vote": 25,
-        "overview": "Daniel Meuser (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 25 days before the vote (0 purchases, 2 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Daniel Meuser (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 25 days before the vote (0 purchases, 2 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "NVDA",
@@ -7751,7 +7751,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 95,
-        "overview": "Dwight Evans (D) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 95 days before the vote (1 purchase, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Dwight Evans (D) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 95 days before the vote (1 purchase, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -7792,7 +7792,7 @@
         "sales": 2,
         "large_trades": 0,
         "min_days_before_vote": 119,
-        "overview": "Kevin Hern (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 119 days before the vote (0 purchases, 2 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Kevin Hern (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 119 days before the vote (0 purchases, 2 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -7833,7 +7833,7 @@
         "sales": 2,
         "large_trades": 2,
         "min_days_before_vote": 266,
-        "overview": "John W. Rose (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 266 days before the vote (0 purchases, 2 sales, 2 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "John W. Rose (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 266 days before the vote (0 purchases, 2 sales, 2 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "MSFT",
@@ -7874,7 +7874,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 48,
-        "overview": "Rick Larsen (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 48 days before the vote (1 purchase, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Rick Larsen (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 48 days before the vote (1 purchase, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "META",
@@ -7903,7 +7903,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 75,
-        "overview": "Dan Newhouse (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 75 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Dan Newhouse (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 75 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "GOOGL",
@@ -7932,7 +7932,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 200,
-        "overview": "Adam Smith (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 200 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Adam Smith (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Information Quality Assurance Act of 2025. Recorded roll-call position on this vote: Yea. Closest trade activity was 200 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "GOOG",
@@ -7963,7 +7963,7 @@
         "sales": 7,
         "large_trades": 0,
         "min_days_before_vote": 117,
-        "overview": "Lisa C. McClain (R) disclosed 17 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 117 days before the vote (10 purchases, 7 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Lisa C. McClain (R) disclosed 17 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 117 days before the vote (10 purchases, 7 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "XOM",
@@ -8184,7 +8184,7 @@
         "sales": 7,
         "large_trades": 0,
         "min_days_before_vote": 15,
-        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 15 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 15 days before the vote (8 purchases, 7 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Gilbert Ray Cisneros, Jr. (D) disclosed 15 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 15 days before the vote (8 purchases, 7 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "CVX",
@@ -8381,7 +8381,7 @@
         "sales": 10,
         "large_trades": 0,
         "min_days_before_vote": 69,
-        "overview": "Julie Johnson (D) disclosed 11 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 69 days before the vote (1 purchase, 10 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Julie Johnson (D) disclosed 11 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Did not vote. Closest trade activity was 69 days before the vote (1 purchase, 10 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "CVX",
@@ -8530,7 +8530,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 21,
-        "overview": "Josh Gottheimer (D) disclosed 5 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 21 days before the vote (4 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Josh Gottheimer (D) disclosed 5 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 21 days before the vote (4 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "XOM",
@@ -8607,7 +8607,7 @@
         "sales": 5,
         "large_trades": 2,
         "min_days_before_vote": 289,
-        "overview": "Jefferson Shreve (R) disclosed 5 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 289 days before the vote (0 purchases, 5 sales, 2 at $50k+). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Jefferson Shreve (R) disclosed 5 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 289 days before the vote (0 purchases, 5 sales, 2 at $50k+). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "XOM",
@@ -8684,7 +8684,7 @@
         "sales": 2,
         "large_trades": 0,
         "min_days_before_vote": 155,
-        "overview": "Val T. Hoyle (D) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 155 days before the vote (1 purchase, 2 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Val T. Hoyle (D) disclosed 3 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 155 days before the vote (1 purchase, 2 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "XOM",
@@ -8737,7 +8737,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 278,
-        "overview": "Robert P. Bresnahan, Jr. (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 278 days before the vote (2 purchases, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Robert P. Bresnahan, Jr. (R) disclosed 2 mapped pre-vote trades within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 278 days before the vote (2 purchases, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "TSLA",
@@ -8778,7 +8778,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 134,
-        "overview": "Thomas R. Suozzi (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 134 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Thomas R. Suozzi (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 134 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "NEE",
@@ -8807,7 +8807,7 @@
         "sales": 0,
         "large_trades": 0,
         "min_days_before_vote": 191,
-        "overview": "Dan Newhouse (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 191 days before the vote (1 purchase, 0 sales). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Dan Newhouse (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 191 days before the vote (1 purchase, 0 sales). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "XOM",
@@ -8836,7 +8836,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 201,
-        "overview": "Adam Smith (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 201 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Adam Smith (D) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Yea. Closest trade activity was 201 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "TSLA",
@@ -8865,7 +8865,7 @@
         "sales": 1,
         "large_trades": 0,
         "min_days_before_vote": 344,
-        "overview": "Sheri Biggs (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 344 days before the vote (0 purchases, 1 sale). These are timing overlaps only. They do not prove the member traded because of this bill or that the vote moved any stock price.",
+        "overview": "Sheri Biggs (R) disclosed 1 mapped pre-vote trade within 365 days of the roll call on Homeowner Energy Freedom Act. Recorded roll-call position on this vote: Nay. Closest trade activity was 344 days before the vote (0 purchases, 1 sale). These are timing overlaps between the trade dates and the roll call.",
         "trades": [
           {
             "ticker": "CVX",

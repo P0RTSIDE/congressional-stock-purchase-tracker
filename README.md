@@ -28,7 +28,7 @@ Access notes, rate limits, and name-matching rules: `data/DATA_NOTES.md`.
 3. **Bill-side interests.** Lobbying organizations linked to bills, with position labels (`src/load_lobbying.py`, LDA).
 4. **Overlap.** Donor profiles of members who crossed their party are compared with the lobbying list on the same bills, and with members who did not cross (`src/run_overlap_analysis.py`).
 5. **Names.** Organization strings differ across FEC, OpenSecrets, and LDA (PAC, Corp, LLC). `src/entity_matching.py` normalizes suffixes and fuzzy-matches with a documented threshold.
-6. **Stock timing.** PTR purchases and sales on tickers tied to controversial bills, inside a window before the roll call. Cross-party members are compared with other members on the same votes (`src/run_stock_analysis.py`). This is a timing overlap, not an insider-trading test.
+6. **Stock timing.** PTR purchases and sales on tickers tied to controversial bills, inside a window before the roll call. Cross-party members are compared with other members on the same votes (`src/run_stock_analysis.py`). This reports a timing overlap.
 7. **Checks.** Results can be split by party, topic, and how specific the overlap is. The MVP comparison does not control for DW-NOMINATE, district lean, or committee seat.
 
 Heavy joins live in `db/schema.sql`:

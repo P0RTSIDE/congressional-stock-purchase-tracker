@@ -264,7 +264,7 @@ export default function App() {
         <h1>Congressional stock trades before controversial votes</h1>
         <p className="hero-sub">
           Select a bill below to see when members traded mapped tickers before
-          voting. Timing overlap only, not proof of wrongdoing or insider trading.
+          voting. The dashboard reports timing overlap.
         </p>
       </header>
 
@@ -293,7 +293,7 @@ export default function App() {
           </li>
           <li>
             <span className="confidence-pill conf-low">Weak thematic</span> Broad sector map
-            (e.g. CVX, JPM), included for completeness, not strong linkage
+            (e.g. CVX, JPM), included for completeness
           </li>
         </ul>
       </section>

@@ -18,7 +18,7 @@ Lobbying disclosures from the LDA API. The default set is bills that already hav
 python -m src.load_lobbying --year 2024 --limit-pages 50
 ```
 
-Overlap scores. The score is an association, not a causal estimate:
+Overlap scores. The score is an association:
 
 ```bash
 python -m src.run_overlap_analysis

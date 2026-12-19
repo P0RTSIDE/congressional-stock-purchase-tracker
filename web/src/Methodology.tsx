@@ -6,7 +6,7 @@ export function Methodology() {
         <p className="hero-sub">
           How this dashboard connects congressional stock trades to votes on
           controversial bills. Everything here is about timing overlap and thematic
-          links, not proof of wrongdoing or stock price impact.
+          links.
         </p>
       </header>
 
@@ -33,7 +33,7 @@ export function Methodology() {
           <li>
             <strong>Stock trades:</strong> Public congressional disclosure records,
             including the member&apos;s name, stock ticker, buy or sell, trade date,
-            and a dollar range (not an exact amount).
+            and a dollar range.
           </li>
           <li>
             <strong>Votes:</strong> Official House and Senate roll-call vote records.
@@ -50,8 +50,8 @@ export function Methodology() {
         <p>
           Each bill has a hand-picked list of stock tickers that might have thematic
           exposure if the bill passes or fails. These are educated guesses about which
-          companies or sectors could be affected, not a verified list of winners and
-          losers.
+          companies or sectors could be affected. The list is an editorial map of
+          possible exposure.
         </p>
         <p>Examples:</p>
         <ul className="method-list">
@@ -63,7 +63,7 @@ export function Methodology() {
         <p>
           Each ticker gets a short explanation and a confidence label: plausible
           direct link, possible indirect link, weak thematic link, or unclear. These
-          are editorial judgments, not measured market impact.
+          are editorial judgments about possible exposure.
         </p>
       </section>
 
@@ -93,7 +93,7 @@ export function Methodology() {
         <h2>Party split</h2>
         <p>
           The same rules apply to Democrats and Republicans. Party breakdowns on the
-          dashboard count how many signals each party has, not who did something wrong.
+          dashboard count how many signals each party has.
         </p>
       </section>
 
@@ -120,8 +120,7 @@ export function Methodology() {
         </ul>
         <p>
           Over a full year, many ordinary portfolio trades will overlap with a vote by
-          chance. Treat every signal as a starting point for questions, not a
-          conclusion.
+          chance. Treat every signal as a starting point for questions.
         </p>
       </section>
     </div>

@@ -318,8 +318,7 @@ def export_report_files(signals: list[StockSignal], summary: dict) -> dict[str, 
     summary_path = PROCESSED_DIR / "stock_legislation_summary.json"
     payload = {
         "framing": (
-            "Temporal associations between PTR trades and legislative votes. "
-            "Not evidence of insider trading, influence, or wrongdoing."
+            "Temporal associations between PTR trades and legislative votes."
         ),
         "summary": summary,
         "signal_count": len(rows),

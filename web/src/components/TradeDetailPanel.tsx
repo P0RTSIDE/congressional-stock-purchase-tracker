@@ -146,9 +146,9 @@ export function TradeDetailPanel({
             "This ticker was on the bill's curated exposure list. Specific market impact is not verified."}
         </p>
         <p className="detail-caveat">
-          <strong>Important:</strong> A timing overlap is not proof the member traded because
-          of this bill, or that the vote moved the stock price. The roll-call position shown
-          is from public records and does not explain why the member voted that way.
+          <strong>Important:</strong> A timing overlap records that a trade and a
+          vote fell near each other. The roll-call position shown is from public
+          records.
         </p>
       </div>
 
