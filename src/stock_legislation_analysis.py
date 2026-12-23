@@ -216,7 +216,7 @@ def persist_signals(conn: sqlite3.Connection, signals: list[StockSignal]) -> int
                     signal_type,
                     int(sig.is_cross_party),
                     sig.party_at_vote,
-                    "Associational timing signal only, not evidence of wrongdoing.",
+                    "Timing overlap between the trade date and the roll call.",
                 ),
             )
             inserted += 1
@@ -354,9 +354,8 @@ def run_stock_analysis(
             "summary": summary,
             "focus_tags": sorted(focus_tags) if focus_tags else None,
             "framing": (
-                "Associational timing analysis only. Members may trade for many "
-                "reasons unrelated to pending legislation; disclosure lag and "
-                "imperfect bill-to-ticker mapping add further uncertainty."
+                "Timing overlap between disclosed trades and legislative votes. "
+                "Disclosure lag and bill-to-ticker mapping add uncertainty."
             ),
         }
 

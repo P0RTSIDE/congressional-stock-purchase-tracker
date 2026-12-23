@@ -1,6 +1,6 @@
 """Run stock–legislation timing analysis.
 
-Associational comparison only — not evidence of insider trading or influence.
+Associational comparison of trade timing around legislative votes.
 
 Usage:
     python -m src.run_stock_analysis

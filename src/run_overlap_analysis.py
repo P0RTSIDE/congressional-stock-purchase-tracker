@@ -1,6 +1,6 @@
 """Run donor-overlap analysis and write reports.
 
-Associational comparison only — not evidence of influence or wrongdoing.
+Associational comparison of donor overlap on cross-party votes.
 
 Usage:
     python -m src.run_overlap_analysis

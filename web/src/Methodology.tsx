@@ -83,8 +83,7 @@ export function Methodology() {
           </li>
           <li>
             Disclosures are often filed weeks after the actual trade. &quot;Days
-            before vote&quot; uses the trade date from the filing, not when it was
-            submitted.
+            before vote&quot; uses the trade date from the filing.
           </li>
         </ul>
       </section>
@@ -104,8 +103,8 @@ export function Methodology() {
           much (in federal disclosure brackets), how many days before the vote, and
           why that stock might relate to the bill. We also show their recorded
           roll-call position (Yea, Nay, etc.) from public vote records. That position
-          is factual only and does not explain why they voted that way or whether the
-          trade was related.
+          is the recorded public vote. The dashboard reports the vote and the
+          nearby trade as separate facts.
         </p>
       </section>
 

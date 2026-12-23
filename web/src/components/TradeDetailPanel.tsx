@@ -143,7 +143,7 @@ export function TradeDetailPanel({
         )}
         <p className="detail-rationale">
           {tickerContext?.rationale ??
-            "This ticker was on the bill's curated exposure list. Specific market impact is not verified."}
+            "This ticker was on the bill's curated exposure list. The map records possible exposure."}
         </p>
         <p className="detail-caveat">
           <strong>Important:</strong> A timing overlap records that a trade and a

@@ -2,7 +2,7 @@
 
 ## Limitations (read before results)
 
-This analysis examines **associations** between cross-party voting and overlap in financial/lobbying profiles. It does **not** establish causation, legal wrongdoing, or the direction of influence.
+This analysis examines **associations** between cross-party voting and overlap in financial/lobbying profiles. Results describe overlap, timing, and alignment.
 
 ### 1. Selection vs. influence (central confound)
 
@@ -12,7 +12,7 @@ The largest interpretive limitation is that **donors often give to candidates wh
 - Coincidental overlap in a complex bill with many interested parties, or
 - Entity-matching false positives across differently named PACs and subsidiaries.
 
-Any finding below is a **signal worth further investigation**, not evidence of influence.
+Any finding below is a **signal worth further investigation**.
 
 ### 2. Data coverage gaps
 
@@ -36,7 +36,7 @@ The MVP comparison is descriptive: crossing members vs. non-crossing members on 
 
 ### 6. Stock–legislation timing (associational extension)
 
-A separate module flags **temporal associations** between congressional PTR stock trades and roll-call votes on **controversial bills** with curated ticker exposure mappings. This is **not** evidence of insider trading or influence.
+A separate module flags **temporal associations** between congressional PTR stock trades and roll-call votes on **controversial bills** with curated ticker exposure mappings. The module reports timing overlap.
 
 **Additional limitations:**
 

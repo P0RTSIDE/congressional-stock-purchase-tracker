@@ -28,10 +28,9 @@ def _bill_context(bill_id: str | None) -> dict:
         "sector": meta.get("sector"),
         "salience": meta.get("salience"),
         "exposure_note": (
-            "Ticker list is a curated thematic map of companies/sectors that "
+            "Ticker list is a curated thematic map of companies and sectors that "
             "could plausibly be affected if the bill passes or fails. "
-            "This project does NOT measure actual stock price impact or prove "
-            "that a specific vote moved a security."
+            "The dashboard reports timing overlap between trades and votes."
         ),
     }
 

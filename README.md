@@ -2,7 +2,7 @@
 
 Joins House and Senate roll-call votes, campaign finance profiles, lobbying disclosures, and periodic transaction reports. The question is descriptive: where cross-party votes line up with shared donors or with stock trades on bill-exposed tickers.
 
-The pipeline cannot separate donor selection (giving to candidates who already agree) from donor influence (a gift changing a vote). The same rules run for Democratic and Republican members. Outputs use association language: donor overlap, financial alignment, timing overlap. They are not findings of causation, influence, or legal wrongdoing.
+The pipeline reports donor overlap on cross-party votes as an association. Donor selection and donor influence stay mixed in the same overlap score. The same rules run for Democratic and Republican members. Outputs use association language: donor overlap, financial alignment, timing overlap.
 
 Limitations are written out in `reports/writeup.md` ahead of any results.
 

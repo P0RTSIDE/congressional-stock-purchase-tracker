@@ -1,6 +1,6 @@
 # Data Source Research & Access Notes
 
-> **Project framing:** All data linkages in this project measure **associations** between voting behavior and financial/lobbying profiles. They do **not** establish causation, influence, or wrongdoing. See `reports/writeup.md` for the full limitations section.
+> **Project framing:** All data linkages in this project measure **associations** between voting behavior and financial/lobbying profiles. See `reports/writeup.md` for the full limitations section.
 
 Last updated: 2026-07-14
 
@@ -234,7 +234,7 @@ House PTRs are PDF-based; Senate EFTS provides searchable electronic forms. Cong
 
 ### Stock–legislation timing analysis
 
-**Framing:** Temporal **associations** between trades and votes on bills with curated ticker exposure — not insider trading, wrongdoing, or causal influence.
+**Framing:** Temporal **associations** between trades and votes on bills with curated ticker exposure.
 
 | Step | Command |
 |------|---------|
